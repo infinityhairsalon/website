@@ -1,0 +1,11 @@
+{%- assign categories = 'Hair|Color & Chemical|Nails|Waxing' | split: '|' -%}
+{%- for category in categories -%}
+  <article class="menu-card">
+    <h3>{{ category | escape }}</h3>
+    <ul class="price-list">
+      {%- for service in site.data.infinity.services[category] %}
+      <li><span class="item">{{ service.name | escape }}{% if service.note != '' %} <small>{{ service.note | escape }}</small>{% endif %}</span><span class="price">{% if service.price.kind == 'consult' %}consult{% else %}{% if service.price.kind == 'addon' %}+{% endif %}${{ service.price.cents | divided_by: 100 }}{% assign cents = service.price.cents | modulo: 100 %}{% if cents > 0 %}.{% if cents < 10 %}0{% endif %}{{ cents }}{% endif %}{% if service.price.kind == 'starting' %}+{% endif %}{% endif %}</span></li>
+      {%- endfor %}
+    </ul>
+  </article>
+{%- endfor -%}

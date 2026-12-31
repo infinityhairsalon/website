@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "hours": {
+    "Monday": {
+      "status": "open",
+      "opens": "09:00",
+      "closes": "20:00",
+      "note": ""
+    },
+    "Tuesday": {
+      "status": "open",
+      "opens": "09:00",
+      "closes": "20:00",
+      "note": ""
+    },
+    "Wednesday": {
+      "status": "open",
+      "opens": "09:00",
+      "closes": "20:00",
+      "note": ""
+    },
+    "Thursday": {
+      "status": "open",
+      "opens": "09:00",
+      "closes": "20:00",
+      "note": ""
+    },
+    "Friday": {
+      "status": "open",
+      "opens": "08:00",
+      "closes": "17:00",
+      "note": ""
+    },
+    "Saturday": {
+      "status": "appointment",
+      "note": "existing clients, deposit required"
+    },
+    "Sunday": {
+      "status": "closed",
+      "note": ""
+    }
+  },
+  "services": {
+    "Hair": [
+      {
+        "id": "hair-1",
+        "name": "Haircut",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 3000
+        }
+      },
+      {
+        "id": "hair-2",
+        "name": "Haircut & Style",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 5000
+        }
+      },
+      {
+        "id": "hair-3",
+        "name": "Kids Haircut",
+        "note": "(14 & under)",
+        "price": {
+          "kind": "fixed",
+          "cents": 2400
+        }
+      },
+      {
+        "id": "hair-4",
+        "name": "Kids Cut with Style",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 3400
+        }
+      },
+      {
+        "id": "hair-5",
+        "name": "Style",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 2000
+        }
+      },
+      {
+        "id": "hair-6",
+        "name": "Bang Trim / Undercut",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 1000
+        }
+      },
+      {
+        "id": "hair-7",
+        "name": "Formal Style",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 8500
+        }
+      }
+    ],
+    "Color & Chemical": [
+      {
+        "id": "color-chemical-1",
+        "name": "Color",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 5500
+        }
+      },
+      {
+        "id": "color-chemical-2",
+        "name": "Foil",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 10000
+        }
+      },
+      {
+        "id": "color-chemical-3",
+        "name": "Partial Foil",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 6500
+        }
+      },
+      {
+        "id": "color-chemical-4",
+        "name": "Highlight",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 6500
+        }
+      },
+      {
+        "id": "color-chemical-5",
+        "name": "Specialty Color",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 15000
+        }
+      },
+      {
+        "id": "color-chemical-6",
+        "name": "Toner",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 5000
+        }
+      },
+      {
+        "id": "color-chemical-7",
+        "name": "Perm",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 8500
+        }
+      },
+      {
+        "id": "color-chemical-8",
+        "name": "Specialty Perms",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 15000
+        }
+      },
+      {
+        "id": "color-chemical-9",
+        "name": "Eyebrow Tinting",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 1000
+        }
+      },
+      {
+        "id": "color-chemical-10",
+        "name": "Extensions",
+        "note": "by Gwen",
+        "price": {
+          "kind": "consult"
+        }
+      }
+    ],
+    "Nails": [
+      {
+        "id": "nails-1",
+        "name": "Manicure",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 3000
+        }
+      },
+      {
+        "id": "nails-2",
+        "name": "Shellac Manicure",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 4500
+        }
+      },
+      {
+        "id": "nails-3",
+        "name": "Pedicure",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 4500
+        }
+      },
+      {
+        "id": "nails-4",
+        "name": "Shellac Pedicure",
+        "note": "",
+        "price": {
+          "kind": "starting",
+          "cents": 5500
+        }
+      },
+      {
+        "id": "nails-5",
+        "name": "French Polish",
+        "note": "(add-on)",
+        "price": {
+          "kind": "addon",
+          "cents": 1000
+        }
+      }
+    ],
+    "Waxing": [
+      {
+        "id": "waxing-1",
+        "name": "Eyebrow or Lip",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 1600
+        }
+      },
+      {
+        "id": "waxing-2",
+        "name": "Eyebrow & Lip",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 1900
+        }
+      },
+      {
+        "id": "waxing-3",
+        "name": "Chin with Lip or Eyebrows",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 2000
+        }
+      },
+      {
+        "id": "waxing-4",
+        "name": "Chin, Lip & Eyebrows",
+        "note": "",
+        "price": {
+          "kind": "fixed",
+          "cents": 2500
+        }
+      }
+    ]
+  }
+}

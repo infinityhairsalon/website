@@ -1,0 +1,5 @@
+{%- assign time_parts = include.time | split: ':' -%}
+{%- assign hour = time_parts[0] | plus: 0 -%}
+{%- assign display_hour = hour | modulo: 12 -%}
+{%- if display_hour == 0 -%}{%- assign display_hour = 12 -%}{%- endif -%}
+{{- display_hour -}}:{{ time_parts[1] }} {% if hour < 12 %}AM{% else %}PM{% endif -%}

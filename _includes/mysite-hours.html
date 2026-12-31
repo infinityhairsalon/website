@@ -1,0 +1,12 @@
+{%- assign days = 'Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday' | split: ',' -%}
+{%- assign hours = site.data.infinity.hours -%}
+{%- assign start = days[0] -%}
+{%- for day in days -%}
+  {%- assign row = hours[day] -%}
+  {%- assign next_day = days[forloop.index] -%}
+  {%- assign next_row = hours[next_day] -%}
+  {%- unless next_row and row.status == next_row.status and row.opens == next_row.opens and row.closes == next_row.closes and row.note == next_row.note -%}
+    <tr><th scope="row">{{ start }}{% if start != day %} &ndash; {{ day }}{% endif %}</th><td>{% case row.status %}{% when 'open' %}{% include mysite-time.html time=row.opens %} &ndash; {% include mysite-time.html time=row.closes %}{% when 'appointment' %}By appointment only{% when 'closed' %}Closed{% endcase %}{% if row.note != '' %}<span class="table-note"> &mdash; {{ row.note | escape }}</span>{% endif %}</td></tr>
+    {%- assign start = next_day -%}
+  {%- endunless -%}
+{%- endfor -%}
